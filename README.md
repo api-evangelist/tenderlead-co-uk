@@ -64,56 +64,22 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TenderLead is a UK‑based tender intelligence SaaS operated by Studea Limited. It helps suppliers, consultants and contractors discover, qualify and track public‑sector contract opportunities. The platform provides fit scoring, compliance checks and workflow tools, with a free tier for browsing and a paid Pro plan at £19 per month offering personalised matches and detailed scoring.
+TenderLead provides UK tender intelligence software that helps suppliers, consultants, and contractors find, qualify, track, and respond to public‑sector tenders. The platform offers source‑linked summaries, fit scoring, compliance checks, deadline tracking, and workflow support, with team‑level access for collaborative bid preparation.
 
-**Areas:** Company · Tender · UK · Procurement · SaaS
+**Areas:** Company · Tender · Procurement · UK · SaaS
 
 ## TenderLead on APIs.io
 
 Everything profiled for TenderLead is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tenderlead-co-uk/](https://apis.io/providers/tenderlead-co-uk/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
-
-- [TenderLead Access Request API](https://apis.io/apis/tenderlead-co-uk/tenderlead-co-uk-access-request-api/) — The Access Request API from TenderLead, for access request.
-- [TenderLead Auth API](https://apis.io/apis/tenderlead-co-uk/tenderlead-co-uk-auth-api/) — The Auth API from TenderLead, for auth.
-- [TenderLead Briefs API](https://apis.io/apis/tenderlead-co-uk/tenderlead-co-uk-briefs-api/) — The Briefs API from TenderLead, for briefs.
-- [TenderLead Feedback API](https://apis.io/apis/tenderlead-co-uk/tenderlead-co-uk-feedback-api/) — The Feedback API from TenderLead, for feedback.
-- [TenderLead Unsubscribe API](https://apis.io/apis/tenderlead-co-uk/tenderlead-co-uk-unsubscribe-api/) — The Unsubscribe API from TenderLead, for unsubscribe.
-- [TenderLead Waitlist API](https://apis.io/apis/tenderlead-co-uk/tenderlead-co-uk-waitlist-api/) — The Waitlist API from TenderLead, for waitlist.
-
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Agentic access (1)
-
-Which operations an agent can call, which act, and which need a human in the loop.
-
-- [TenderLead Agentic Access](https://apis.io/agentic-access/tenderlead-co-uk/tenderlead-co-uk-agentic-access/)
-
-#### JSON Schema (1)
-
-The data models the API reads and writes.
-
-- [DailyBrief](https://apis.io/schemas/tenderlead-co-uk/tenderlead-co-uk-daily-brief/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Tenderlead Co Uk Context](https://apis.io/jsonld/tenderlead-co-uk/tenderlead-co-uk-context/)
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [TenderLead API Rules](https://apis.io/rules/tenderlead-co-uk/tenderlead-co-uk-rules/)
-
-#### Security (3)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [TenderLead Authentication](https://apis.io/security/tenderlead-co-uk/tenderlead-co-uk-authentication/)
 - [TenderLead Domain Security](https://apis.io/security/tenderlead-co-uk/tenderlead-co-uk-domain-security/)
 - [TenderLead Vulnerability Disclosure](https://apis.io/security/tenderlead-co-uk/tenderlead-co-uk-vulnerability-disclosure/)
 
@@ -128,6 +94,7 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://tenderlead.co.uk/)
+- [Documentation](https://tenderlead.co.uk/api-docs)
 - [API reference](https://tenderlead.co.uk/llms.txt)
 - [Pricing](https://tenderlead.co.uk/pricing)
 - [Security](https://tenderlead.co.uk/privacy)
@@ -136,32 +103,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.8** — developing · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 25.2** — emerging · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 83.9 |
-| Contract quality | 54.1 |
-| Contract governance | 79.1 |
+| Discoverability | 58.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
 | Operational transparency | 9.5 |
-| Developer ergonomics | 32.6 |
+| Developer ergonomics | 31.0 |
 | Access clarity | 51.5 |
 
-**Agent readiness 60.5** — agent-ready (gated down from agent-native)
+**Agent readiness 24.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
-| Agentic Access | unknown |
+| Spec Presence | — |
+| Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | verified |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | — |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -171,13 +138,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
-**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tenderlead-co-uk/](https://apis.io/providers/tenderlead-co-uk/).
 
